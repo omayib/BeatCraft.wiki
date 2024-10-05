@@ -23,7 +23,7 @@ The general steps of backtracking are
 3. **Backtrack:**  
    If extending candidate $x$ does not lead to a valid solution, discard or "backtrack" by returning to the previous state and exploring other potential candidates.
 
-# Recursive Representation:
+# Recursive Representation
 
 We can describe the backtracking process in terms of a recursive function:
 
@@ -39,7 +39,7 @@ We can describe the backtracking process in terms of a recursive function:
 \right.
 ```
 
-### Example: Finding Combinations in an Array of Note Values
+**Example: Finding Combinations in an Array of Note Values**
 
 Suppose you are given an array of note values:
 
@@ -49,7 +49,7 @@ Suppose you are given an array of note values:
 
 The goal is to find **combinations** of note values that sum up to a specific target duration (e.g., 2 beats). This can be solved using backtracking by trying different subsets of the array, checking if their sum matches the target.
 
-#### High-Level Steps:
+**High-Level Steps:**
 
 1. Start with an empty combination.
 2. Try adding a note value from the array to the combination.
@@ -59,7 +59,7 @@ The goal is to find **combinations** of note values that sum up to a specific ta
 4. Repeat the process, recursively exploring different combinations of note values.
 5. Backtrack if the current combination does not lead to a valid solution, and explore other possibilities.
 
-#### Example Workflow:
+**Example Workflow:**
 
 - Start with an empty set: $[]$
 - Add $0.25$: $[0.25]$
