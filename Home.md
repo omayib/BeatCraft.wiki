@@ -45,7 +45,7 @@ We're all about generating amazing melodies by combining music knowledge with sm
 
 Syncopation refers to rhythms that emphasize off-beats or weak beats, creating a sense of surprise or tension in the music.
 We analyze the positions of accented beats (e.g., notes that fall on off-beats or weak beats) using a syncopation index or complexity measures like the Gómez-Naveda Syncopation Index.
-High syncopation can make a rhythm more "complex" but may sound less "regular" or "predictable."
+High syncopation can make a rhythm more "complex" but may sound less "regular" or "predictable." [Read more about it.](https://github.com/omayib/BeatCraft/wiki/G%C3%B3mez%E2%80%90Naveda-Syncopation-Index)
 
 ## **2. Rhythmic Density**
 Rhythmic density refers to how many notes are played within a given time frame.
