@@ -5,8 +5,26 @@ BeatCraft came to life when I noticed my friend, a game programmer, was struggli
 
 As an AI Engineer and musician, I found this problem super interesting. That's when i decided to create an SDK that can easily fit into any game programming framework, especially in Python. And thus, BeatCraft was born - crating beautiful beats for your game!
 
+# **Wanna Try it?**
+## Prerequisite
+### Soundfont Setup
+1. Soundfonts are needed to convert MIDI files to WAV. [Follow this guide](https://member.keymusician.com/Member/FluidR3_GM/index.html) to get started.
+2. Install fluidsynth:
+* On Ubuntu : `sudo apt-get install fluidsynth` 
+* On macOS :  `brew install fluidsynth`
+3. Set the soundfont path in your project directory with this command  
+```
+export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth
+```
+4. In the SDK, the path will be used like this: 
+```
+self.sound_font = sound_font or os.getenv('SOUND_FONT_PATH')
+```
+
 How do we evaluate the algorithm?
 We're all about generating amazing melodies by combining music knowledge with smart algorithms. To keep things on point, we use a mix of musical intuition and objective measurements to evaluate our result. We've got a few method we rely on to do that.
+
+
 
 ## **1. Syncopation**
 
