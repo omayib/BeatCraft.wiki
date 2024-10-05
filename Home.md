@@ -1,5 +1,3 @@
-Welcome to the BeatCraft wiki!
-
 # **What is BeatCraft?**
 BeatCraft came to life when I noticed my friend, a game programmer, was struggling to find the right sounds for their game. They were busy with game logic, optimization, and visuals, but sound? Not so much.
 
