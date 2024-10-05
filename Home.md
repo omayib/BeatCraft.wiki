@@ -37,10 +37,8 @@ source ~/.bash_profile  # For macOS
 ```
 
 
-
-How do we evaluate the algorithm?
+# **How do we evaluate the algorithm?**
 We're all about generating amazing melodies by combining music knowledge with smart algorithms. To keep things on point, we use a mix of musical intuition and objective measurements to evaluate our result. We've got a few method we rely on to do that.
-
 
 
 ## **1. Syncopation**
