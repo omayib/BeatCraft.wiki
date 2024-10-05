@@ -52,7 +52,7 @@ For example:
 * Four quarter notes (1 beat each) are valid.
 * Sixteen sixteenth notes (0.25 beats each) are valid.
 
-### Mathematical Representation:
+### Mathematical Representation
 
 Let:
 
@@ -87,7 +87,7 @@ x₁ + x₂ + x₃ + x₄ + x₅
 ```
 must be an integer representing the total number of note durations.
 
-#### Solution Space
+### Solution Space
 
 The solutions to these two equations will give the valid combinations of note durations that satisfy both the duration (1 bar) and item limit constraints.
 
