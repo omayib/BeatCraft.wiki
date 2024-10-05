@@ -1,6 +1,6 @@
 Backtracking is a **general algorithmic technique** and does not have a specific mathematical formula. However, it follows a recursive approach that can be described in steps. The essence of backtracking can be formulated based on **decision trees** or **state spaces**, but it doesn't boil down to a single mathematical equation like a typical optimization formula. 
 
-### Pseudo-Mathematical Description
+# Pseudo-Mathematical Description
 
 Backtracking solves a problem by incrementally building candidates to the solutions and discarding each partial candidate (state) as soon as it determines that this candidate cannot lead to a valid solution.
 
@@ -23,7 +23,7 @@ The general steps of backtracking are
 3. **Backtrack:**  
    If extending candidate $x$ does not lead to a valid solution, discard or "backtrack" by returning to the previous state and exploring other potential candidates.
 
-### Recursive Representation:
+# Recursive Representation:
 
 We can describe the backtracking process in terms of a recursive function:
 
