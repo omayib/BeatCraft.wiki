@@ -76,4 +76,10 @@ For each note:
    - Next strong beat: 4 (which is the start of the next measure, weight 4).
    - Syncopation contribution: \( |0 - 4| = 4 \).
 
-Total Syncop
+Total Syncopation Index: \( 1 + 3 + 1 + 4 = 9 \).
+
+## Conclusion
+
+The **Gómez-Naveda Syncopation Index** captures the deviation of rhythms from expected metric positions by comparing the metric strength of the current beat to the next strong beat. The more a rhythm emphasizes off-beats or weak beats before a strong beat arrives, the higher the syncopation score.
+
+This formula and method are useful for analyzing syncopation in various musical genres, especially in rhythms where syncopation is a key feature (e.g., jazz, African music, Latin music). The index is an important tool for quantifying rhythmic complexity in music analysis.
