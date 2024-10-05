@@ -66,12 +66,12 @@ Let:
 
 We need to find combinations of 𝑥₁, 𝑥₂, 𝑥₃, 𝑥₄, 𝑥₅ such that they satisfy the following constraints:
 
-#### 1. Total sum of beats (1 bar in 4/4 time):
+**1. Total sum of beats (1 bar in 4/4 time):**
 ```math
 4x₁ + 2x₂ + x₃ + 0.5x₄ + 0.25x₅ = 4
 ```
 
-#### 2. Maximum number of items:
+**2. Maximum number of items:**
 ```math
 x₁ + x₂ + x₃ + x₄ + x₅ \leq 16
 ```
