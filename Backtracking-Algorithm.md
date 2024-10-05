@@ -1,6 +1,6 @@
 Backtracking is a **general algorithmic technique** and does not have a specific mathematical formula. However, it follows a recursive approach that can be described in steps. The essence of backtracking can be formulated based on **decision trees** or **state spaces**, but it doesn't boil down to a single mathematical equation like a typical optimization formula. 
 
-### Pseudo-Mathematical Description:
+### Pseudo-Mathematical Description
 
 Backtracking solves a problem by incrementally building candidates to the solutions and discarding each partial candidate (state) as soon as it determines that this candidate cannot lead to a valid solution.
 
@@ -11,7 +11,7 @@ Let:
 - $C(x)$ be a function that generates all possible **children** (next candidates) from the current candidate $x$.
 - $isValid(x)$ be a function that determines whether a candidate $x$ is valid according to problem constraints.
 
-The general steps of backtracking are:
+The general steps of backtracking are
 
 1. **Base Case (Stopping Condition):**  
    If $f(x) = \text{True}$ (i.e., candidate $x$ is a solution), stop and return $x$.
@@ -27,31 +27,43 @@ The general steps of backtracking are:
 
 We can describe the backtracking process in terms of a recursive function:
 
-\[
+```math
 \text{Backtrack}(x) =
-\begin{cases}
-    \text{Return } x, \text{ if } f(x) = \text{True (solution found)} \\
-    \text{For each child } y \in C(x), \text{ if } isValid(y): \\
-    \quad \text{Backtrack}(y) \\
-    \text{Otherwise, backtrack to previous state.}
-\end{cases}
-\]
+\left\{
+\begin{aligned}
+    &\text{Return } x, \text{ if } f(x) = \text{True (solution found)} \\
+    &\text{For each child } y \in C(x), \text{ if } isValid(y): \\
+    &\quad \text{Backtrack}(y) \\
+    &\text{Otherwise, backtrack to previous state.}
+\end{aligned}
+\right.
+```
 
-### Example: N-Queens Problem
+### Example: Finding Combinations in an Array of Note Values
 
-For a problem like placing $N$-queens on a chessboard:
-- $P$ is the problem of placing queens on an $N \times N$ board.
-- $S$ represents the candidate positions for placing the queens.
-- $f(x)$ checks whether $x$ represents a valid configuration of $N$ queens (none attack each other).
-- $C(x)$ generates valid moves for the next queen placement.
-- $isValid(x)$ checks whether placing a queen at a specific position is valid given the current configuration.
+Suppose you are given an array of note values:
 
-### High-Level Steps for Backtracking:
+```math
+\text{Array} = [0.25, 0.25, 0.25, 0.25, 0.25, 0.5, 0.25, 2]
+```
 
-1. Start with an empty configuration.
-2. Try placing a queen on row $i$, column $j$.
-3. If valid, move to the next row and continue.
-4. If invalid or all placements have been tried, backtrack to the previous row and try a new position.
-5. Repeat until a solution is found or all configurations have been explored.
+The goal is to find **combinations** of note values that sum up to a specific target duration (e.g., 2 beats). This can be solved using backtracking by trying different subsets of the array, checking if their sum matches the target.
 
-This process systematically explores the decision tree, going deeper and backtracking when invalid configurations are encountered.
+#### High-Level Steps:
+
+1. Start with an empty combination.
+2. Try adding a note value from the array to the combination.
+3. Check if the sum of the current combination equals the target duration:
+   - If the sum matches the target, this combination is a solution.
+   - If the sum exceeds the target, discard this combination (backtrack) and try a different note value.
+4. Repeat the process, recursively exploring different combinations of note values.
+5. Backtrack if the current combination does not lead to a valid solution, and explore other possibilities.
+
+#### Example Workflow:
+
+- Start with an empty set: $[]$
+- Add $0.25$: $[0.25]$
+- Add another $0.25$: $[0.25, 0.25]$
+- Continue adding values and checking if the sum equals the target (2 beats).
+
+This process systematically explores all possible combinations of note values that sum to 2, using backtracking to eliminate invalid combinations and explore valid ones.
