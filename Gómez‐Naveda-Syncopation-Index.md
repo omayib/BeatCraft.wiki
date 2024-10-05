@@ -57,7 +57,7 @@ Where:
 
 ## Example Calculation
 
-Let’s consider a simple rhythmic pattern: `[(0, 1), (1.5, 0.5), (2, 1), (3.5, 0.5)]`.
+Let’s consider a simple rhythmic pattern: [(0, 1), (1.5, 0.5), (2, 1), (3.5, 0.5)].
 
 For each note:
 1. **Note at beat 0** (weight 4):
