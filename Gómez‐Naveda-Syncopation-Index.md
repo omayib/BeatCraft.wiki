@@ -31,16 +31,16 @@ The **Gómez-Naveda Syncopation Index** is designed to measure the level of sync
 
 The syncopation index can be represented by the following formula:
 
-\[
+```math
 S = \sum_{i=1}^{N} \left| W_{\text{next\_strong\_beat}(i)} - W_{\text{current\_beat}(i)} \right|
-\]
+```
 
 Where:
-- \( S \) is the syncopation index (overall syncopation score).
-- \( N \) is the total number of notes in the rhythm.
-- \( W_{\text{current\_beat}(i)} \) is the weight of the beat where the \( i \)-th note occurs.
-- \( W_{\text{next\_strong\_beat}(i)} \) is the weight of the **next strong beat** after the \( i \)-th note.
-- The **absolute difference** between the two weights indicates the degree of syncopation contributed by the \( i \)-th note.
+- $S$ is the syncopation index (overall syncopation score).
+- $N$ is the total number of notes in the rhythm.
+- $`W_{\text{current\_beat}(i)}`$ is the weight of the beat where the $i$-th note occurs.
+- $`W_{\text{next\_strong\_beat}(i)}`$ is the weight of the **next strong beat** after the $i$-th note.
+- The **absolute difference** between the two weights indicates the degree of syncopation contributed by the $i$-th note.
 
 ## Example of Metric Weights in 4/4 Time
 
