@@ -62,7 +62,7 @@ Let:
 - 𝑥₄ be the number of eighth notes (0.5 beats each),
 - 𝑥₅ be the number of sixteenth notes (0.25 beats each).
 
-#### Objective:
+**Objective**
 
 We need to find combinations of 𝑥₁, 𝑥₂, 𝑥₃, 𝑥₄, 𝑥₅ such that they satisfy the following constraints:
 
@@ -76,7 +76,7 @@ We need to find combinations of 𝑥₁, 𝑥₂, 𝑥₃, 𝑥₄, 𝑥₅ such
 x₁ + x₂ + x₃ + x₄ + x₅ \leq 16
 ```
 
-#### Constraints:
+**Constraints**
 ```math
 x₁, x₂, x₃, x₄, x₅ \geq 0
 ```
@@ -87,11 +87,11 @@ x₁ + x₂ + x₃ + x₄ + x₅
 ```
 must be an integer representing the total number of note durations.
 
-### Solution Space:
+#### Solution Space
 
 The solutions to these two equations will give the valid combinations of note durations that satisfy both the duration (1 bar) and item limit constraints.
 
-#### For example:
+**For example:**
 
 1. If 𝑥₁ = 1 (one whole note), the rest must be zero:
 ```math
