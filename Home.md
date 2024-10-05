@@ -18,6 +18,25 @@ export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth
 ```
 self.sound_font = sound_font or os.getenv('SOUND_FONT_PATH')
 ```
+The command `export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth` sets the environment variable SOUND_FONT_PATH temporarily for the current terminal session. Once you close the terminal or start a new session, the environment variable will no longer be set.
+
+Making the SOUND_FONT_PATH permanent
+To make the environment variable permanent across sessions, you need to add it to your shell's configuration file. This will ensure that the variable is set every time you open a new terminal session.  Follow this step to make the variable permanent.
+Add the export command to your ~/.bashrc (linux) or ~/.bash_profile (macOS) file:
+```
+echo 'export SOUND_FONT_PATH="/path/to/soundfont.sf2"' >> ~/.bashrc
+```
+for macOS:
+```
+echo 'export SOUND_FONT_PATH="/path/to/soundfont.sf2"' >> ~/.bash_profile
+```
+After adding the line, reload the file to apply the changes.
+```
+source ~/.bashrc  # For Linux
+source ~/.bash_profile  # For macOS
+```
+
+
 
 How do we evaluate the algorithm?
 We're all about generating amazing melodies by combining music knowledge with smart algorithms. To keep things on point, we use a mix of musical intuition and objective measurements to evaluate our result. We've got a few method we rely on to do that.
