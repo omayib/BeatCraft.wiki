@@ -44,7 +44,9 @@ In Linux/MacOS
 export DEFAULT_OUTPUT_DIR="/path/to/output/directory"
 ```
 Check the environment
-```echo $DEFAULT_OUTPUT_DIR```
+```
+echo $DEFAULT_OUTPUT_DIR
+```
 
 
 
@@ -54,7 +56,9 @@ set DEFAULT_OUTPUT_DIR=C:\path\to\output\directory
 ```
 
 Check the environment
-```echo %DEFAULT_OUTPUT_DIR%```
+```
+echo %DEFAULT_OUTPUT_DIR%
+```
 
 
 # **How do we evaluate the algorithm?**
