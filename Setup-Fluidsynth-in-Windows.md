@@ -18,8 +18,6 @@ You’ll want to add FluidSynth to your **PATH** so that it can be used from any
 
 - Press `Win + S`, type **Environment Variables**, and click on **Edit the system environment variables**.
   
-  ![Environment Variables Search](https://i.imgur.com/dctfUQG.png)
-
 - In the **System Properties** window, click the **Environment Variables** button.
 
 2. **Add FluidSynth to the Path:**
@@ -33,7 +31,6 @@ Edit the `Path` Variable:
 2.1. **Locate the Path variable** under either **User variables** or **System variables** and select it. Then, click **Edit**.
    - If the Path variable doesn’t exist, click **New** to create it.
 
-   ![Path Variable](https://i.imgur.com/cfHEhmW.png)
 
 2.2. **Add the FluidSynth directory**:
    - In the **Edit Environment Variable** window, click **New** and paste the path to the folder where you extracted FluidSynth’s `bin` folder. For example:
@@ -43,7 +40,6 @@ Edit the `Path` Variable:
 
    This will allow you to run FluidSynth from any directory in Command Prompt or PowerShell.
 
-   ![Edit Path](https://i.imgur.com/CUfmEn7.png)
 
 2.3. **Click OK** to save the changes and close the windows.
 
@@ -59,8 +55,6 @@ If you regularly use a specific SoundFont with FluidSynth, it’s helpful to set
      ```
      C:\SoundFonts
      ```
-
-   ![SoundFont Path](https://i.imgur.com/Fd6HBw8.png)
 
 3.3. **Click OK** to save the changes and close the windows.
 
