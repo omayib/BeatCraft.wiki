@@ -78,7 +78,7 @@ sdk = BeatCraft()
 ### Define the parameter
 You can define parameters using `BeatCraftConfig`:
 ```python
-bcconfig = BeatCraftConfig(file_name='output_bt')
+bcconfig = BeatCraftConfig(output_dir='output',file_name='music-game')
 ```
 
 Initialize `BeatCraft` with your configuration
@@ -96,7 +96,6 @@ The result will be a list of paired notes and their durations (note values):
 By default, the algorithm uses a Genetic Algorithm. However, you can change the melody generation algorithm:
 
 ```python
-sdk = BeatCraft(output_dir='output',file_name='music-game')
 sdk.set_melody_engine(CraftingBackingTrack())
 melodies = sdk.compose_melody()
 ```
