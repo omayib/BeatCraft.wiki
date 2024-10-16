@@ -10,6 +10,7 @@ As an AI Engineer and musician, I found this problem super interesting. That's w
 2. Install fluidsynth:
 * On Ubuntu : `sudo apt-get install fluidsynth` 
 * On macOS :  `brew install fluidsynth`
+* On Windows : Follow instructions [here](https://github.com/omayib/BeatCraft/wiki/Setup-Fluidsynth-in-Windows)
 3. Set the soundfont path in your project directory with this command  
 ```
 export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth
