@@ -5,7 +5,7 @@ BeatCraft came to life when I noticed my friend, a game programmer, was struggli
 
 As an AI Engineer and musician, I found this problem super interesting. That's when i decided to create an SDK that can easily fit into any game programming framework, especially in Python. And thus, BeatCraft was born - crating beautiful beats for your game!
 
-Open [https://craftingbeat.com](https://craftingbeat.com){:target="_blank"} for listening the result.
+Open [https://craftingbeat.com](https://craftingbeat.com) for listening the result.
 
 # **Wanna Try it?**
 ## Prerequisite
