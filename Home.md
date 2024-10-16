@@ -43,7 +43,7 @@ After adding the line, reload the file to apply the changes.
 source ~/.bashrc  # For Linux
 source ~/.bash_profile  # For macOS
 ```
-### Installation
+## Installation
 BeatCraft is available on PyPI. To install it, run:
 ```bash
 pip install beatcraft
