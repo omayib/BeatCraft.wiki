@@ -9,13 +9,15 @@ Open [https://craftingbeat.com](https://craftingbeat.com) for listening the resu
 
 # **Wanna Try it?**
 ## Prerequisite
+### Environment
+We recommend the minimum spec for generate music is 16 GB ram. If you are using Google Colab free version, you only have 12 GB RAM and the process will automatically stopped when reach tha maksimum ram usage.
 ### Soundfont Setup
 1. Soundfonts are needed to convert MIDI files to WAV. [Follow this guide](https://member.keymusician.com/Member/FluidR3_GM/index.html) to get started.
 2. Install fluidsynth:
 * On Ubuntu : `sudo apt-get install fluidsynth` 
 * On macOS :  `brew install fluidsynth`
-* On Windows : Follow instructions [here](https://github.com/omayib/BeatCraft/wiki/Setup-Fluidsynth-in-Windows)
-* On Google Colab : Follow instruction [here](https://github.com/omayib/BeatCraft/wiki/Setup-FluidSynth-in-Google-Colab-Environment)
+* On Windows : follow instructions [here](https://github.com/omayib/BeatCraft/wiki/Setup-Fluidsynth-in-Windows)
+* On Google Colab : follow instruction [here](https://github.com/omayib/BeatCraft/wiki/Setup-FluidSynth-in-Google-Colab-Environment)
 3. Set the soundfont path in your project directory with this command  
 ```
 export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth
@@ -28,7 +30,7 @@ The command `export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth` sets the environm
 
 Making the SOUND_FONT_PATH permanent
 To make the environment variable permanent across sessions, you need to add it to your shell's configuration file. This will ensure that the variable is set every time you open a new terminal session.  Follow this step to make the variable permanent.
-Add the export command to your ~/.bashrc (linux) or ~/.bash_profile (macOS) file:
+Add the export command to your `~/.bashrc` (linux) or `~/.bash_profile` (macOS) file:
 ```
 echo 'export SOUND_FONT_PATH="/path/to/soundfont.sf2"' >> ~/.bashrc
 ```
