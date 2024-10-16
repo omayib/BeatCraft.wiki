@@ -60,6 +60,13 @@ Check the environment
 echo %DEFAULT_OUTPUT_DIR%
 ```
 
+For Google Colab, follow instruction bellow
+```
+import os
+
+# Set the environment variable
+os.environ['DEFAULT_OUTPUT_DIR'] = '/content/output_directory'
+```
 
 # **How do we evaluate the algorithm?**
 We're all about generating amazing melodies by combining music knowledge with smart algorithms. To keep things on point, we use a mix of musical intuition and objective measurements to evaluate our result. We've got a few method we rely on to do that.
