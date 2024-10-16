@@ -1,5 +1,3 @@
-# Gómez-Naveda Syncopation Index
-
 The **Gómez-Naveda Syncopation Index** is designed to measure the level of syncopation in a rhythm by quantifying how much the rhythm deviates from the expected strong beats in a metric hierarchy. While the exact formula used by Gómez and Naveda is not publicly available, their approach generally follows well-known principles of syncopation measures based on **metric hierarchy** and the **shift in accents** from strong beats to weak beats.
 
 ## General Idea
