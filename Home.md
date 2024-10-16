@@ -38,6 +38,24 @@ source ~/.bashrc  # For Linux
 source ~/.bash_profile  # For macOS
 ```
 
+## Set the default output directory
+In Linux/MacOS
+```
+export DEFAULT_OUTPUT_DIR="/path/to/output/directory"
+```
+Check the environment
+```echo $DEFAULT_OUTPUT_DIR```
+
+
+
+In Windows you can follow this command
+```
+set DEFAULT_OUTPUT_DIR=C:\path\to\output\directory
+```
+
+Check the environment
+```echo %DEFAULT_OUTPUT_DIR%```
+
 
 # **How do we evaluate the algorithm?**
 We're all about generating amazing melodies by combining music knowledge with smart algorithms. To keep things on point, we use a mix of musical intuition and objective measurements to evaluate our result. We've got a few method we rely on to do that.
