@@ -11,6 +11,7 @@ As an AI Engineer and musician, I found this problem super interesting. That's w
 * On Ubuntu : `sudo apt-get install fluidsynth` 
 * On macOS :  `brew install fluidsynth`
 * On Windows : Follow instructions [here](https://github.com/omayib/BeatCraft/wiki/Setup-Fluidsynth-in-Windows)
+* On Google Colab : Follow instruction [here](https://github.com/omayib/BeatCraft/wiki/Setup-FluidSynth-in-Google-Colab-Environment)
 3. Set the soundfont path in your project directory with this command  
 ```
 export SOUND_FONT_PATH=$PATH:/path/to/fluidsynth
