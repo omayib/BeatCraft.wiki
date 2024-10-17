@@ -23,5 +23,6 @@ output
 |- fitness_score_evaluation_[date-time]_[genre]-[mood]-[emotional].png
 |- features-0_[date-time]_[genre]-[mood]-[emotional].png
 ```
-example [date-time]_[genre]-[mood]-[emotional].wav -> 0_2024-10-12_14-12-42_GameGenre.RPG-GameMood.RELAXING-GameEmotional.CHALLENGE
-features-0 is can be mfcc, chroma, or energy
+**example** 
+* `[date-time]_[genre]-[mood]-[emotional].wav` -> `0_2024-10-12_14-12-42_GameGenre.RPG-GameMood.RELAXING-GameEmotional.CHALLENGE.wav`
+* features-0 is can be mfcc, chroma, or energy
